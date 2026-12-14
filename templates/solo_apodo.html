@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block contenido %}
+<section class="caja">
+  <p class="tema">Modo solo</p>
+  <h1>{{ cuestionario.titulo }}</h1>
+  <form method="post" class="formulario">
+    <label for="apodo">Tu apodo</label>
+    <input id="apodo" name="apodo" maxlength="20" required autofocus autocomplete="off" placeholder="Ej. Santi">
+    {% if error %}<p class="error">{{ error }}</p>{% endif %}
+    <button class="boton grande" type="submit">¡A jugar!</button>
+  </form>
+</section>
+{% endblock %}

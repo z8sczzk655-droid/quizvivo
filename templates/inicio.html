@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block contenido %}
+<section class="portada">
+  <h1>Trivias en vivo</h1>
+  <p class="sub">Elige un cuestionario. Mientras más rápido aciertes, más puntos ganas.</p>
+</section>
+<section class="tarjetas">
+  {% for c in cuestionarios %}
+  <article class="tarjeta">
+    <span class="tema">{{ c.tema }}</span>
+    <h2>{{ c.titulo }}</h2>
+    <p>{{ c.descripcion }}</p>
+    <p class="meta">{{ c.num_preguntas }} preguntas</p>
+    {% if c.fuente_titulo %}
+    <p class="fuente">Basado en: <a href="{{ c.fuente_url }}" target="_blank" rel="noopener">{{ c.fuente_titulo }}</a></p>
+    {% endif %}
+    <a class="boton" href="{{ url_for('solo.pedir_apodo', slug=c.slug) }}">Jugar solo</a>
+  </article>
+  {% endfor %}
+</section>
+{% endblock %}

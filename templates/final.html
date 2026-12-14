@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block contenido %}
+<section class="caja final">
+  <p class="tema">{{ intento.titulo }}</p>
+  <h1>¡Terminaste, {{ intento.apodo }}!</h1>
+  <p class="gran-puntaje">{{ intento.puntos }} <small>puntos</small></p>
+  <p class="aciertos">{{ intento.correctas }} de {{ intento.total }} correctas</p>
+  <h2>Top 10 histórico</h2>
+  <ol class="ranking">
+    {% for t in top %}
+    <li class="{{ 'yo' if t.id == intento.id }}">
+      <span class="lugar">{{ loop.index }}</span>
+      <span class="nombre">{{ t.apodo }}</span>
+      <span class="pts">{{ t.puntos }}</span>
+    </li>
+    {% endfor %}
+  </ol>
+  <div class="acciones">
+    <a class="boton" href="{{ url_for('solo.pedir_apodo', slug=intento.slug) }}">Jugar otra vez</a>
+    <a class="boton secundario" href="{{ url_for('inicio') }}">Otros cuestionarios</a>
+  </div>
+</section>
+{% endblock %}

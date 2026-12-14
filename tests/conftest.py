@@ -25,3 +25,11 @@ def conn():
     db.inicializar(conexion)
     yield conexion
     conexion.close()
+
+
+@pytest.fixture
+def cliente(conn):
+    from app import app
+
+    app.config["TESTING"] = True
+    return app.test_client()

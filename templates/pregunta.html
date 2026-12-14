@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block contenido %}
+<section class="juego" id="juego"
+         data-url="{{ url_for('solo.responder', token=token) }}"
+         data-restante="{{ intento.restante_ms }}"
+         data-segundos="{{ intento.segundos }}">
+  <div class="estado">
+    <span>Pregunta {{ intento.pregunta_actual }} de {{ intento.total }}</span>
+    <span class="puntos">{{ intento.puntos }} pts</span>
+  </div>
+  <div class="reloj"><div class="reloj-barra" id="barra"></div><span id="segundos"></span></div>
+  <h1 class="pregunta">{{ intento.texto }}</h1>
+  <div class="opciones">
+    {% for letra, o in opciones %}
+    <button class="opcion opcion-{{ letra }}" data-id="{{ o.id }}">
+      <span class="letra">{{ letra }}</span><span class="texto">{{ o.texto }}</span>
+    </button>
+    {% endfor %}
+  </div>
+  <div class="resultado" id="resultado" hidden>
+    <p class="veredicto" id="veredicto"></p>
+    <p class="explicacion" id="explicacion"></p>
+    <a class="boton grande" id="siguiente" href="#">Siguiente</a>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='solo.js') }}"></script>{% endblock %}
