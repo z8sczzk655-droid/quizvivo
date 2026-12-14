@@ -1,0 +1,22 @@
+# PostgreSQL local con Docker, para quien no tenga Postgres.app.
+# Uso: docker compose up -d
+# Luego: DATABASE_URL=postgresql://quizvivo:quizvivo@localhost:5432/quizvivo
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: quizvivo
+      POSTGRES_PASSWORD: quizvivo
+      POSTGRES_DB: quizvivo
+    ports:
+      - "5432:5432"
+    volumes:
+      - datos_postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U quizvivo"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+volumes:
+  datos_postgres:

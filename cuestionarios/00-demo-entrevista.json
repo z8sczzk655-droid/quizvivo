@@ -1,0 +1,69 @@
+{
+  "slug": "demo-entrevista",
+  "titulo": "Demo: lo que me pediste aprender",
+  "descripcion": "5 preguntas rápidas sobre bases de datos, GitHub, pipelines, Docker y sobre esta misma app.",
+  "tema": "Demo",
+  "fuente": null,
+  "preguntas": [
+    {
+      "texto": "¿Qué pasa si ejecutas DELETE FROM usuarios; sin WHERE?",
+      "segundos": 15,
+      "opciones": [
+        "Borra solo la primera fila",
+        "Marca un error y no hace nada",
+        "Borra todas las filas de la tabla",
+        "Borra la tabla completa, estructura incluida"
+      ],
+      "correcta": 2,
+      "explicacion": "Sin WHERE, DELETE borra todas las filas. La tabla sigue existiendo vacía; para eliminarla se usa DROP TABLE."
+    },
+    {
+      "texto": "¿Para qué sirve el archivo .gitignore?",
+      "segundos": 15,
+      "opciones": [
+        "Para decirle a Git qué archivos NO debe rastrear ni subir",
+        "Para ignorar los errores de Python",
+        "Para ocultar el repositorio en GitHub",
+        "Para borrar archivos viejos"
+      ],
+      "correcta": 0,
+      "explicacion": "Ahí se listan cosas como .env (contraseñas), .venv/ o __pycache__/, que no deben subirse al repositorio."
+    },
+    {
+      "texto": "En un pipeline de CI/CD, una prueba falla. ¿Qué pasa con el despliegue?",
+      "segundos": 15,
+      "opciones": [
+        "Se publica igual",
+        "El pipeline se marca en rojo y no se publica esa versión",
+        "GitHub borra el commit",
+        "Render arregla el error solo"
+      ],
+      "correcta": 1,
+      "explicacion": "Ese es el punto del pipeline: solo llega a producción el código que pasó las pruebas."
+    },
+    {
+      "texto": "¿Qué es un contenedor de Docker?",
+      "segundos": 15,
+      "opciones": [
+        "Una computadora física en la nube",
+        "Un lenguaje de programación",
+        "Un tipo de base de datos",
+        "Un paquete aislado con una app y todo lo que necesita para correr igual en cualquier máquina"
+      ],
+      "correcta": 3,
+      "explicacion": "Docker empaqueta la app con sus dependencias. Esta app trae un docker-compose.yml para levantar PostgreSQL en local, y el pipeline corre su PostgreSQL de prueba en un contenedor."
+    },
+    {
+      "texto": "En esta app, ¿quién mide cuánto tardaste en contestar?",
+      "segundos": 15,
+      "opciones": [
+        "Tu celular",
+        "El servidor, con la hora guardada en PostgreSQL",
+        "Google Meet",
+        "Nadie, los puntos son al azar"
+      ],
+      "correcta": 1,
+      "explicacion": "El servidor guarda cuándo empezó la pregunta y calcula el tiempo al recibir tu respuesta. Así nadie puede hacer trampa cambiando la hora de su celular."
+    }
+  ]
+}

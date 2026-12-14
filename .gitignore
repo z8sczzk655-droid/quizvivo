@@ -1,0 +1,16 @@
+# Variables de entorno (nunca se suben)
+.env
+.env.*
+!.env.example
+
+# Entorno virtual y cachés de Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Notas personales (solo en mi Mac)
+PREPARACION_ENTREVISTA.md
+GUIA_PARA_APRENDER.md

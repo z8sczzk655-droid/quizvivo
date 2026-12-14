@@ -1,0 +1,105 @@
+{
+  "slug": "git-github-gitignore",
+  "titulo": "Git, GitHub y .gitignore",
+  "descripcion": "Control de versiones, repositorios remotos y qué nunca debe subirse.",
+  "tema": "Control de versiones",
+  "fuente": null,
+  "preguntas": [
+    {
+      "texto": "¿Cuál es la diferencia entre Git y GitHub?",
+      "segundos": 20,
+      "opciones": [
+        "Son exactamente lo mismo",
+        "Git es un lenguaje y GitHub un editor",
+        "Git es el programa de control de versiones; GitHub es un sitio que guarda repositorios de Git en internet",
+        "GitHub solo funciona sin Git"
+      ],
+      "correcta": 2,
+      "explicacion": "Git corre en tu computadora y guarda el historial. GitHub (o Bitbucket, o GitLab) aloja ese historial en internet para compartirlo y automatizar cosas."
+    },
+    {
+      "texto": "¿Qué hace git commit?",
+      "segundos": 20,
+      "opciones": [
+        "Guarda en el historial local una versión de los cambios preparados, con un mensaje",
+        "Sube los cambios a GitHub",
+        "Descarga el repositorio",
+        "Borra los cambios"
+      ],
+      "correcta": 0,
+      "explicacion": "El commit es como un punto de guardado. Todavía está solo en tu computadora hasta que haces git push."
+    },
+    {
+      "texto": "¿Qué comando sube tus commits al repositorio remoto?",
+      "segundos": 20,
+      "opciones": [
+        "git pull",
+        "git add",
+        "git status",
+        "git push"
+      ],
+      "correcta": 3,
+      "explicacion": "git push envía tus commits a GitHub. git pull hace lo contrario: trae los cambios del remoto."
+    },
+    {
+      "texto": "¿Qué debe ir siempre en el .gitignore de una app con base de datos?",
+      "segundos": 20,
+      "opciones": [
+        "El README.md",
+        "El archivo .env con las contraseñas",
+        "El requirements.txt",
+        "El código de la app"
+      ],
+      "correcta": 1,
+      "explicacion": "El .env guarda secretos como DATABASE_URL. Se sube solo un .env.example sin valores reales, como plantilla."
+    },
+    {
+      "texto": "Subiste por error tu .env a un repositorio público. ¿Qué es lo más importante?",
+      "segundos": 20,
+      "opciones": [
+        "Borrar el archivo en un nuevo commit; con eso basta",
+        "Renombrar el repositorio",
+        "Cambiar la contraseña expuesta, porque sigue en el historial de Git",
+        "Nada, nadie lo va a ver"
+      ],
+      "correcta": 2,
+      "explicacion": "Borrarlo en un nuevo commit no lo quita del historial, y hay bots que buscan contraseñas en repos públicos. La contraseña se debe cambiar."
+    },
+    {
+      "texto": "En un .gitignore, ¿qué significa la línea !.env.example?",
+      "segundos": 20,
+      "opciones": [
+        "Ignora .env.example",
+        "Es un comentario",
+        "Borra .env.example",
+        "Excepción: sí rastrea .env.example aunque otra regla como .env.* lo ignore"
+      ],
+      "correcta": 3,
+      "explicacion": "El signo ! crea una excepción. Así se ignoran todos los .env.* menos la plantilla."
+    },
+    {
+      "texto": "¿Qué es un pull request?",
+      "segundos": 20,
+      "opciones": [
+        "Una petición para unir los cambios de una rama a otra, normalmente con revisión",
+        "Un comando para descargar el repo",
+        "Un error de GitHub",
+        "Una forma de borrar ramas"
+      ],
+      "correcta": 0,
+      "explicacion": "En el pull request se revisa el código y el pipeline corre las pruebas antes de unirlo a main."
+    },
+    {
+      "texto": "¿Qué hace git rm --cached .env?",
+      "segundos": 20,
+      "opciones": [
+        "Borra .env de tu computadora",
+        "Deja de rastrear .env en Git pero lo conserva en tu computadora",
+        "Sube .env a GitHub",
+        "Cifra el archivo .env"
+      ],
+      "correcta": 1,
+      "explicacion": "Sirve cuando un archivo ya se subió por error: Git deja de rastrearlo y luego lo agregas al .gitignore."
+    }
+  ]
+}

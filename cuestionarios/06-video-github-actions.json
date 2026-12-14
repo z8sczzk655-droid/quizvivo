@@ -1,0 +1,96 @@
+{
+  "slug": "video-github-actions",
+  "titulo": "Del video: GitHub Actions gratis y fácil (Pelado Nerd)",
+  "descripcion": "Cuestionario armado a partir de la transcripción de un video de YouTube sobre CI/CD con GitHub Actions.",
+  "tema": "DevOps",
+  "fuente": {
+    "titulo": "GitHub Actions - Free and Easy CI/CD on GitHub (Pelado Nerd)",
+    "url": "https://www.youtube.com/watch?v=MNBf-ylhtK0"
+  },
+  "preguntas": [
+    {
+      "texto": "Según el video, ¿qué hace especial a GitHub Actions frente a otros servicios de CI/CD?",
+      "segundos": 20,
+      "opciones": [
+        "Es el único que corre en la nube",
+        "Puedes usar pasos (acciones) que otras personas ya programaron, en lugar de escribir todo desde cero",
+        "No necesita archivos de configuración",
+        "Solo funciona con Kubernetes"
+      ],
+      "correcta": 1,
+      "explicacion": "El video explica que en otros servicios tienes que programar tus propios scripts, mientras que en GitHub Actions reutilizas acciones ya hechas, como construir y subir una imagen de Docker."
+    },
+    {
+      "texto": "En el video, ¿dónde se crea el archivo del workflow?",
+      "segundos": 20,
+      "opciones": [
+        "En la carpeta .github/workflows, con un archivo que termina en .yaml",
+        "En la raíz, con el nombre actions.txt",
+        "Dentro de la carpeta de Docker",
+        "En la configuración de Docker Hub"
+      ],
+      "correcta": 0,
+      "explicacion": "Basta con crear .github/workflows y poner adentro un archivo .yaml; el nombre del archivo lo eliges tú."
+    },
+    {
+      "texto": "¿Qué es runs-on, según el video?",
+      "segundos": 20,
+      "opciones": [
+        "El nombre del repositorio",
+        "El comando para correr Docker",
+        "La máquina virtual donde se ejecuta todo; en el ejemplo, Ubuntu",
+        "La rama que se publica"
+      ],
+      "correcta": 2,
+      "explicacion": "GitHub levanta una máquina virtual y ahí corren los pasos. El autor recomienda Ubuntu porque es sencillo y conocido."
+    },
+    {
+      "texto": "¿Qué hace la acción actions/checkout del ejemplo?",
+      "segundos": 20,
+      "opciones": [
+        "Cobra los minutos usados",
+        "Revisa la ortografía del código",
+        "Cierra el pull request",
+        "Descarga el código del repositorio dentro de la máquina virtual"
+      ],
+      "correcta": 3,
+      "explicacion": "Es el primer paso: sin el código dentro de la máquina virtual no hay nada que construir ni probar."
+    },
+    {
+      "texto": "¿Dónde guardó el autor su usuario y contraseña de Docker Hub?",
+      "segundos": 20,
+      "opciones": [
+        "Escritos en el archivo YAML",
+        "En los secrets del repositorio, en la configuración (Settings) de GitHub",
+        "En el Dockerfile",
+        "En un archivo .txt dentro del repo"
+      ],
+      "correcta": 1,
+      "explicacion": "Los secrets quedan disponibles para las acciones como variables de entorno, sin aparecer en el código."
+    },
+    {
+      "texto": "En el ejemplo, ¿qué evento dispara el workflow?",
+      "segundos": 20,
+      "opciones": [
+        "Un horario cada noche",
+        "Abrir un issue",
+        "Un push al repositorio",
+        "Un clic en Docker Hub"
+      ],
+      "correcta": 2,
+      "explicacion": "Al hacer git push, el job empieza solo y se puede ver avanzar en la pestaña Actions."
+    },
+    {
+      "texto": "¿Dónde buscó el autor una acción hecha por otra persona para usar kubectl?",
+      "segundos": 20,
+      "opciones": [
+        "En el GitHub Marketplace, sección de acciones",
+        "En Stack Overflow",
+        "En la App Store",
+        "En la documentación de Python"
+      ],
+      "correcta": 0,
+      "explicacion": "El Marketplace tiene acciones de la comunidad listas para usar; cada una explica en su repositorio cómo configurarla."
+    }
+  ]
+}

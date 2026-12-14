@@ -1,0 +1,105 @@
+{
+  "slug": "postgresql-sql",
+  "titulo": "PostgreSQL y SQL",
+  "descripcion": "Tablas, llaves, consultas y seguridad en bases de datos relacionales.",
+  "tema": "Bases de datos",
+  "fuente": null,
+  "preguntas": [
+    {
+      "texto": "¿Qué comando de SQL sirve para leer datos de una tabla?",
+      "segundos": 20,
+      "opciones": [
+        "SELECT",
+        "INSERT",
+        "UPDATE",
+        "CREATE"
+      ],
+      "correcta": 0,
+      "explicacion": "SELECT consulta datos. INSERT agrega filas, UPDATE las modifica y CREATE crea tablas u otros objetos."
+    },
+    {
+      "texto": "¿Para qué sirve una PRIMARY KEY (llave primaria)?",
+      "segundos": 20,
+      "opciones": [
+        "Para ordenar la tabla alfabéticamente",
+        "Para identificar de forma única cada fila",
+        "Para cifrar la tabla",
+        "Para conectar la base a internet"
+      ],
+      "correcta": 1,
+      "explicacion": "La llave primaria no se repite ni puede ser nula, así que cada fila tiene un identificador único, como el id."
+    },
+    {
+      "texto": "¿Qué es una FOREIGN KEY (llave foránea)?",
+      "segundos": 20,
+      "opciones": [
+        "Una contraseña de la base de datos",
+        "Una tabla de otro país",
+        "Una columna que apunta a la llave primaria de otra tabla",
+        "Una copia de seguridad"
+      ],
+      "correcta": 2,
+      "explicacion": "Por ejemplo, respuestas.jugador_id apunta a jugadores.id. Así la base impide guardar respuestas de jugadores que no existen."
+    },
+    {
+      "texto": "¿Qué hace COUNT(*) junto con GROUP BY opcion_id?",
+      "segundos": 20,
+      "opciones": [
+        "Suma los ids de las opciones",
+        "Borra las opciones repetidas",
+        "Ordena las opciones al azar",
+        "Cuenta cuántas filas hay para cada opción"
+      ],
+      "correcta": 3,
+      "explicacion": "GROUP BY agrupa las filas por opción y COUNT(*) cuenta cada grupo. Así esta app sabe cuántos eligieron A, B, C o D."
+    },
+    {
+      "texto": "En Python con psycopg, ¿cómo se evita la inyección SQL?",
+      "segundos": 20,
+      "opciones": [
+        "Escribiendo el SQL con f-strings",
+        "Usando parámetros %s y pasando los valores aparte",
+        "Poniendo el SQL en mayúsculas",
+        "Guardando el SQL en un archivo .txt"
+      ],
+      "correcta": 1,
+      "explicacion": "Con %s, psycopg envía los datos separados del SQL, así un texto malicioso nunca se ejecuta como código."
+    },
+    {
+      "texto": "¿Qué restricción impide que un jugador responda dos veces la misma pregunta en esta app?",
+      "segundos": 20,
+      "opciones": [
+        "NOT NULL",
+        "DEFAULT",
+        "UNIQUE (jugador_id, pregunta_id)",
+        "SERIAL"
+      ],
+      "correcta": 2,
+      "explicacion": "UNIQUE sobre la pareja jugador–pregunta hace que la base rechace una segunda respuesta, aunque alguien intente enviarla a mano."
+    },
+    {
+      "texto": "¿Qué tipo de columna conviene para guardar precios con centavos?",
+      "segundos": 20,
+      "opciones": [
+        "NUMERIC(10,2)",
+        "INTEGER",
+        "TEXT",
+        "BOOLEAN"
+      ],
+      "correcta": 0,
+      "explicacion": "NUMERIC guarda decimales exactos. Los tipos de punto flotante pueden tener pequeños errores de redondeo con dinero."
+    },
+    {
+      "texto": "¿Qué hace ON DELETE CASCADE en una llave foránea?",
+      "segundos": 20,
+      "opciones": [
+        "Impide borrar cualquier fila",
+        "Al borrar la fila padre, borra también las filas que dependen de ella",
+        "Hace una copia antes de borrar",
+        "Borra la base de datos completa"
+      ],
+      "correcta": 1,
+      "explicacion": "Si se borra una partida, se borran sus jugadores y respuestas, y no quedan datos huérfanos."
+    }
+  ]
+}

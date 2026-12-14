@@ -1,0 +1,105 @@
+{
+  "slug": "python-basico",
+  "titulo": "Python básico",
+  "descripcion": "Tipos de datos, listas, diccionarios y funciones.",
+  "tema": "Programación",
+  "fuente": null,
+  "preguntas": [
+    {
+      "texto": "¿Qué devuelve len([1, 2, 3])?",
+      "segundos": 15,
+      "opciones": [
+        "2",
+        "3",
+        "6",
+        "Un error"
+      ],
+      "correcta": 1,
+      "explicacion": "len cuenta los elementos de la lista: 3."
+    },
+    {
+      "texto": "¿Qué imprime print(type(3.0))?",
+      "segundos": 15,
+      "opciones": [
+        "<class 'int'>",
+        "<class 'str'>",
+        "<class 'float'>",
+        "<class 'number'>"
+      ],
+      "correcta": 2,
+      "explicacion": "3.0 tiene punto decimal, así que es un float."
+    },
+    {
+      "texto": "¿Qué devuelve \"hola\"[1]?",
+      "segundos": 15,
+      "opciones": [
+        "\"h\"",
+        "\"o\"",
+        "\"l\"",
+        "Un error"
+      ],
+      "correcta": 1,
+      "explicacion": "Los índices empiezan en 0: h=0, o=1, l=2, a=3."
+    },
+    {
+      "texto": "¿Qué valores toma i en for i in range(3)?",
+      "segundos": 15,
+      "opciones": [
+        "1, 2, 3",
+        "0, 1, 2, 3",
+        "0, 1, 2",
+        "3, 2, 1"
+      ],
+      "correcta": 2,
+      "explicacion": "range(3) va de 0 hasta 3 sin incluirlo."
+    },
+    {
+      "texto": "¿Cuál es el resultado de 10 // 3?",
+      "segundos": 15,
+      "opciones": [
+        "3",
+        "3.33",
+        "1",
+        "30"
+      ],
+      "correcta": 0,
+      "explicacion": "// es división entera: descarta los decimales. 10 / 3 daría 3.333..."
+    },
+    {
+      "texto": "Si d = {\"a\": 1}, ¿qué devuelve d.get(\"b\", 0)?",
+      "segundos": 15,
+      "opciones": [
+        "None",
+        "Un error KeyError",
+        "\"b\"",
+        "0"
+      ],
+      "correcta": 3,
+      "explicacion": "get devuelve el valor por defecto (0) cuando la clave no existe, sin lanzar error."
+    },
+    {
+      "texto": "¿Cuál es la diferencia principal entre una lista y una tupla?",
+      "segundos": 20,
+      "opciones": [
+        "La lista se puede modificar; la tupla no",
+        "La tupla es más grande",
+        "La lista solo guarda números",
+        "No hay diferencia"
+      ],
+      "correcta": 0,
+      "explicacion": "Las listas [ ] son mutables; las tuplas ( ) son inmutables."
+    },
+    {
+      "texto": "¿Con qué palabra se define una función en Python?",
+      "segundos": 15,
+      "opciones": [
+        "function",
+        "func",
+        "define",
+        "def"
+      ],
+      "correcta": 3,
+      "explicacion": "Por ejemplo: def calcular_puntos(ms, segundos):"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "pipelines-cicd",
+  "titulo": "Pipelines CI/CD: GitHub Actions y Bitbucket",
+  "descripcion": "Automatizar pruebas y despliegues en cada push.",
+  "tema": "DevOps",
+  "fuente": null,
+  "preguntas": [
+    {
+      "texto": "¿Qué es la integración continua (CI)?",
+      "segundos": 20,
+      "opciones": [
+        "Escribir código sin parar",
+        "Probar e integrar automáticamente el código cada vez que alguien sube cambios",
+        "Hacer respaldos diarios",
+        "Un tipo de base de datos"
+      ],
+      "correcta": 1,
+      "explicacion": "En cada push, un servidor instala el proyecto y corre las pruebas para detectar errores pronto."
+    },
+    {
+      "texto": "¿Qué es el despliegue continuo (CD)?",
+      "segundos": 20,
+      "opciones": [
+        "Publicar automáticamente la nueva versión cuando las pruebas pasan",
+        "Desplegar el menú de la app",
+        "Borrar versiones viejas",
+        "Copiar el código a una USB"
+      ],
+      "correcta": 0,
+      "explicacion": "CI comprueba el código y CD lo publica. En esta app, Render publica solo cuando GitHub Actions sale en verde."
+    },
+    {
+      "texto": "¿En qué carpeta van los workflows de GitHub Actions?",
+      "segundos": 20,
+      "opciones": [
+        "/actions",
+        "En el README.md",
+        "En .gitignore",
+        ".github/workflows/"
+      ],
+      "correcta": 3,
+      "explicacion": "GitHub ejecuta cualquier archivo .yml dentro de .github/workflows/ en la raíz del repositorio."
+    },
+    {
+      "texto": "En un workflow, ¿qué define on: push?",
+      "segundos": 20,
+      "opciones": [
+        "El nombre del workflow",
+        "Cuándo se ejecuta: cada vez que hay un push",
+        "La versión de Python",
+        "Dónde se publica la app"
+      ],
+      "correcta": 1,
+      "explicacion": "on define los eventos que disparan el workflow: push, pull_request, un horario o un botón manual."
+    },
+    {
+      "texto": "¿Qué es el runner en runs-on: ubuntu-latest?",
+      "segundos": 20,
+      "opciones": [
+        "La máquina virtual donde se ejecutan los pasos del job",
+        "El programador que corre las pruebas",
+        "Un comando de Git",
+        "La base de datos de producción"
+      ],
+      "correcta": 0,
+      "explicacion": "GitHub presta una máquina virtual con Ubuntu, ejecuta los pasos y luego la destruye."
+    },
+    {
+      "texto": "¿Dónde se guarda una contraseña que necesita el pipeline?",
+      "segundos": 20,
+      "opciones": [
+        "Escrita dentro del archivo YAML",
+        "En el README",
+        "En los Secrets del repositorio (Settings → Secrets and variables → Actions)",
+        "En un commit aparte"
+      ],
+      "correcta": 2,
+      "explicacion": "Los secretos se guardan cifrados y el pipeline los usa sin que aparezcan en el código ni en los registros."
+    },
+    {
+      "texto": "¿Cómo se llama el archivo de configuración de Bitbucket Pipelines?",
+      "segundos": 20,
+      "opciones": [
+        "pipeline.json",
+        ".bitbucket/workflow.yml",
+        "Dockerfile",
+        "bitbucket-pipelines.yml, en la raíz del repositorio"
+      ],
+      "correcta": 3,
+      "explicacion": "Hace lo mismo que GitHub Actions, pero en Bitbucket. Su plan gratis incluye menos minutos al mes."
+    },
+    {
+      "texto": "¿Para qué sirve el bloque services: postgres en el pipeline de esta app?",
+      "segundos": 20,
+      "opciones": [
+        "Para publicar la base de datos en internet",
+        "Para levantar un PostgreSQL de prueba, en un contenedor, mientras corren las pruebas",
+        "Para respaldar la base de Neon",
+        "Para instalar Python"
+      ],
+      "correcta": 1,
+      "explicacion": "Las pruebas usan una base real pero desechable. Se borra al terminar y nunca toca los datos de producción."
+    }
+  ]
+}

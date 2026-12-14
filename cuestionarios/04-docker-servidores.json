@@ -1,0 +1,105 @@
+{
+  "slug": "docker-servidores",
+  "titulo": "Docker y servidores",
+  "descripcion": "Contenedores, imágenes, puertos y cómo vive una app en producción.",
+  "tema": "Infraestructura",
+  "fuente": null,
+  "preguntas": [
+    {
+      "texto": "¿Qué problema resuelve Docker?",
+      "segundos": 20,
+      "opciones": [
+        "Hace que el código se escriba solo",
+        "Que una app corra igual en cualquier máquina, empaquetada con lo que necesita",
+        "Acelera el internet",
+        "Reemplaza a GitHub"
+      ],
+      "correcta": 1,
+      "explicacion": "Se acaba el \"en mi computadora sí funciona\": el contenedor lleva consigo sus dependencias y su configuración."
+    },
+    {
+      "texto": "¿Cuál es la diferencia entre una imagen y un contenedor?",
+      "segundos": 20,
+      "opciones": [
+        "La imagen es la plantilla; el contenedor es una copia de esa imagen en ejecución",
+        "Son lo mismo",
+        "El contenedor es una foto de la app",
+        "La imagen solo existe en Windows"
+      ],
+      "correcta": 0,
+      "explicacion": "De una misma imagen (por ejemplo postgres:16) puedes crear muchos contenedores."
+    },
+    {
+      "texto": "¿Qué archivo describe cómo construir tu propia imagen de Docker?",
+      "segundos": 20,
+      "opciones": [
+        "requirements.txt",
+        "docker.txt",
+        ".gitignore",
+        "Dockerfile"
+      ],
+      "correcta": 3,
+      "explicacion": "El Dockerfile lista los pasos: imagen base, copiar el código, instalar dependencias y el comando para arrancar."
+    },
+    {
+      "texto": "¿Para qué sirve docker-compose.yml?",
+      "segundos": 20,
+      "opciones": [
+        "Para escribir pruebas",
+        "Para definir y levantar varios servicios juntos con un comando, como PostgreSQL",
+        "Para subir el código a GitHub",
+        "Para comprimir archivos"
+      ],
+      "correcta": 1,
+      "explicacion": "Con docker compose up -d se levanta PostgreSQL en local sin instalarlo directamente en la computadora."
+    },
+    {
+      "texto": "En ports: - \"5432:5432\", ¿qué significa?",
+      "segundos": 20,
+      "opciones": [
+        "Que la base tiene 5432 tablas",
+        "La versión de PostgreSQL",
+        "Conecta el puerto 5432 de tu computadora con el 5432 del contenedor",
+        "El número máximo de usuarios"
+      ],
+      "correcta": 2,
+      "explicacion": "El formato es puerto_de_tu_máquina:puerto_del_contenedor. 5432 es el puerto estándar de PostgreSQL."
+    },
+    {
+      "texto": "¿Por qué se usa un volumen para PostgreSQL en Docker?",
+      "segundos": 20,
+      "opciones": [
+        "Para que suene más fuerte",
+        "Para que los datos no se pierdan al borrar o recrear el contenedor",
+        "Para que corra más rápido",
+        "Para conectarse a GitHub"
+      ],
+      "correcta": 1,
+      "explicacion": "El contenedor es desechable, pero el volumen guarda los archivos de la base aparte."
+    },
+    {
+      "texto": "¿Qué es un servidor, en el contexto de una app web?",
+      "segundos": 20,
+      "opciones": [
+        "Una computadora encendida todo el tiempo que recibe peticiones y responde",
+        "Un mesero digital",
+        "El navegador del usuario",
+        "Un archivo de configuración"
+      ],
+      "correcta": 0,
+      "explicacion": "En esta app hay dos: Render ejecuta la app de Flask y Neon ejecuta PostgreSQL."
+    },
+    {
+      "texto": "¿Qué hace gunicorn en producción?",
+      "segundos": 20,
+      "opciones": [
+        "Es la base de datos",
+        "Es un editor de código",
+        "Ejecuta la app de Flask y atiende muchas peticiones a la vez",
+        "Hace las pruebas"
+      ],
+      "correcta": 2,
+      "explicacion": "flask run es solo para programar. gunicorn es un servidor robusto para producción, con varios procesos e hilos."
+    }
+  ]
+}
